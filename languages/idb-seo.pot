@@ -1,0 +1,350 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: IDB SEO 1.1.0\n"
+"Report-Msgid-Bugs-To: t.signature89@gmail.com\n"
+"POT-Creation-Date: 2026-11-30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "IDB SEO"
+msgstr ""
+
+msgid "SEO"
+msgstr ""
+
+msgid "IDB SEO Audit"
+msgstr ""
+
+msgid "SEO Audit"
+msgstr ""
+
+msgid "การตั้งค่าทั่วไป"
+msgstr ""
+
+msgid "Technical SEO"
+msgstr ""
+
+msgid "Structured Data (Schema)"
+msgstr ""
+
+msgid "ตั้งค่าข้อมูลพื้นฐานของเว็บไซต์เพื่อใช้ในการสร้าง Metadata และ Structured Data"
+msgstr ""
+
+msgid "เปิดหรือปิดฟีเจอร์ทางเทคนิค SEO ตามความเหมาะสม"
+msgstr ""
+
+msgid "สร้าง JSON-LD จากข้อมูลจริงบนหน้าเว็บ ระบบจะตรวจสอบและไม่สร้างซ้ำหากพบปลั๊กอิน SEO อื่นที่ออก Schema อยู่แล้ว"
+msgstr ""
+
+msgid "ชื่อเว็บไซต์ (สำหรับชื่อองค์กร)"
+msgstr ""
+
+msgid "ชื่อองค์กร"
+msgstr ""
+
+msgid "แม่แบบ SEO Title เริ่มต้น"
+msgstr ""
+
+msgid "คำอธิบาย Meta เริ่มต้น"
+msgstr ""
+
+msgid "ที่อยู่ GitHub Repository (สำหรับอัปเดต)"
+msgstr ""
+
+msgid "เปิดใช้งาน XML Sitemap"
+msgstr ""
+
+msgid "เปิดใช้งาน Canonical URL"
+msgstr ""
+
+msgid "จัดการ Robots.txt"
+msgstr ""
+
+msgid "เปิดใช้งาน Structured Data"
+msgstr ""
+
+msgid "ประเภทธุรกิจ (Schema)"
+msgstr ""
+
+msgid "URL โลโก้องค์กร"
+msgstr ""
+
+msgid "หมายเลขโทรศัพท์"
+msgstr ""
+
+msgid "ที่อยู่ (สำหรับ LocalBusiness)"
+msgstr ""
+
+msgid "พิกัด latitude, longitude"
+msgstr ""
+
+msgid "ใช้เป็นชื่อเว็บไซต์ใน SEO Title และชื่อองค์กรใน Structured Data ถ้ายังไม่ระบุชื่อองค์กร"
+msgstr ""
+
+msgid "ชื่อองค์กรสำหรับ Structured Data ประเภท Organization"
+msgstr ""
+
+msgid "ตัวแปรที่ใช้ได้: %%site_name%%, %%page_title%%, %%post_title%%, %%category%%, %%sep%% ตัวอย่าง: %s"
+msgstr ""
+
+msgid "คำอธิบาย Meta Description เริ่มต้นสำหรับหน้าที่ยังไม่ได้ตั้งค่าแยกต่างหาก"
+msgstr ""
+
+msgid "ระบุที่อยู่ repository บน GitHub เช่น https://github.com/user/idb-seo เพื่อใช้ตรวจสอบเวอร์ชันใหม่สำหรับการอัปเดตปลั๊กอิน"
+msgstr ""
+
+msgid "สร้าง XML Sitemap ที่ /sitemap.xml ให้ Search Engine เข้าถึงหน้าต่าง ๆ ของเว็บไซต์"
+msgstr ""
+
+msgid "เพิ่มแท็ก Canonical URL เพื่อบอก Search Engine ว่าหน้าใดคือหน้าหลัก ป้องกันเนื้อหาซ้ำ"
+msgstr ""
+
+msgid "จัดการเนื้อหาของไฟล์ Robots.txt ของเว็บไซต์"
+msgstr ""
+
+msgid "OUTPUT JSON-LD สำหรับ Organization, WebSite, Article, BreadcrumbList และ Product (WooCommerce)"
+msgstr ""
+
+msgid "เลือก LocalBusiness หากต้องการระบุที่อยู่และพิกัดของธุรกิจ"
+msgstr ""
+
+msgid "URL ของโลโก้องค์กร (สำหรับ property logo ใน Schema)"
+msgstr ""
+
+msgid "SEO Title"
+msgstr ""
+
+msgid "ชื่อหน้าที่จะแสดงในผลการค้นหา ถ้าปล่อยว่างจะใช้ชื่อบทความ/หน้าตามเดิม"
+msgstr ""
+
+msgid "Meta Description"
+msgstr ""
+
+msgid "คำอธิบายสั้น ๆ ของหน้านี้สำหรับแสดงในผลการค้นหา"
+msgstr ""
+
+msgid "Canonical URL"
+msgstr ""
+
+msgid "ระบุ URL หลักของหน้านี้ถ้าต้องการ override จากค่าเริ่มต้น (ปล่อยว่างเพื่อใช้ค่าตาม Permalink)"
+msgstr ""
+
+msgid "คำสั่ง Robots (หน้านี้)"
+msgstr ""
+
+msgid "ใช้ค่าเริ่มต้น (index, follow)"
+msgstr ""
+
+msgid "noindex, follow (ไม่ทำดัชนี แต่ติดตามลิงก์)"
+msgstr ""
+
+msgid "index, nofollow (ทำดัชนี แต่ไม่ติดตามลิงก์)"
+msgstr ""
+
+msgid "noindex, nofollow (ไม่ทำดัชนี และไม่ติดตามลิงก์)"
+msgstr ""
+
+msgid "ควบคุมว่า Search Engine ควรทำดัชนีหรือติดตามลิงก์ในหน้านี้หรือไม่"
+msgstr ""
+
+msgid "มีเวอร์ชันใหม่ของ IDB SEO พร้อมอัปเดต (%s) กรุณาอัปเดตเพื่อรับฟีเจอร์และการปรับปรุงล่าสุด"
+msgstr ""
+
+msgid "ไปที่หน้า Plugins เพื่ออัปเดต"
+msgstr ""
+
+msgid "ดูรายละเอียดการเปลี่ยนแปลงบน GitHub"
+msgstr ""
+
+msgid "ตรวจสอบปัญหา SEO ระดับเว็บไซต์และรายหน้า พร้อมคำแนะนำวิธีแก้ไข การตรวจจะทำงานเมื่อคุณกดปุ่มเท่านั้น"
+msgstr ""
+
+msgid "ตรวจสอบ SEO ตอนนี้"
+msgstr ""
+
+msgid "คุณไม่มีสิทธิ์ที่จำเป็นสำหรับการกระทำนี้"
+msgstr ""
+
+msgid "ตรวจสอบเสร็จสิ้นแล้ว ผลลัพธ์ด้านล่างนี้"
+msgstr ""
+
+msgid "สรุปผลการตรวจ"
+msgstr ""
+
+msgid "ไม่พบปัญหา SEO เบื้องต้น เว็บไซต์ของคุณอยู่ในสภาพดี"
+msgstr ""
+
+msgid "ยังไม่มีผลการตรวจ กดปุ่มด้านบนเพื่อเริ่มตรวจสอบ"
+msgstr ""
+
+msgid "ปัญหา"
+msgstr ""
+
+msgid "รายละเอียด"
+msgstr ""
+
+msgid "วิธีแก้ไข"
+msgstr ""
+
+msgid "ตำแหน่ง"
+msgstr ""
+
+msgid "สำคัญมาก"
+msgstr ""
+
+msgid "ควรแก้ไข"
+msgstr ""
+
+msgid "ข้อมูลเพิ่มเติม"
+msgstr ""
+
+msgid "XML Sitemap ปิดใช้งาน"
+msgstr ""
+
+msgid "Search Engine ไม่สามารถค้นพบหน้าต่าง ๆ ของเว็บไซต์ได้ง่าย"
+msgstr ""
+
+msgid "เปิดใช้งาน XML Sitemap ในหน้า Settings → SEO"
+msgstr ""
+
+msgid "Canonical URL ปิดใช้งาน"
+msgstr ""
+
+msgid "เสี่ยงต่อปัญหาเนื้อหาซ้ำเมื่อมีหลาย URL ชี้ไปยังหน้าเดียวกัน"
+msgstr ""
+
+msgid "เปิดใช้งาน Canonical URL ในหน้า Settings → SEO"
+msgstr ""
+
+msgid "ไม่มี Meta Description เริ่มต้น"
+msgstr ""
+
+msgid "หน้าที่ไม่ได้กำหนดคำอธิบายแยกจะไม่มี meta description"
+msgstr ""
+
+msgid "กรอกคำอธิบาย Meta เริ่มต้นในหน้า Settings → SEO"
+msgstr ""
+
+msgid "ตรวจพบปลั๊กอิน SEO อื่นที่ออก Structured Data"
+msgstr ""
+
+msgid "IDB SEO ข้ามการออก Schema เพื่อป้องกันความซ้ำซ้อน"
+msgstr ""
+
+msgid "ตรวจสอบว่า Schema จากปลั๊กอินอื่นครบถ้วน หรือปิดใช้งานปลั๊กอินนั้นแล้วเปิด Schema ของ IDB SEO แทน"
+msgstr ""
+
+msgid "ยังไม่ได้ระบุชื่อองค์กร"
+msgstr ""
+
+msgid "ข้อมูล Organization Schema จะใช้ชื่อเว็บไซต์แทน"
+msgstr ""
+
+msgid "กรอกชื่อองค์กรในหน้า Settings → SEO เพื่อความถูกต้องของ Structured Data"
+msgstr ""
+
+msgid "ยังไม่ได้ตั้ง SEO Title"
+msgstr ""
+
+msgid "หน้านี้ใช้ชื่อบทความ/หน้าเป็นชื่อในผลการค้นหา"
+msgstr ""
+
+msgid "ตั้งค่า SEO Title ในกล่อง IDB SEO เมื่อแก้ไขหน้านี้"
+msgstr ""
+
+msgid "ไม่มี Meta Description"
+msgstr ""
+
+msgid "หน้านี้ไม่มีคำอธิบายสำหรับผลการค้นหา"
+msgstr ""
+
+msgid "เพิ่ม Meta Description ในกล่อง IDB SEO หรือตั้งค่าเริ่มต้นในหน้า Settings"
+msgstr ""
+
+msgid "ไม่พบ H1 ในเนื้อหา"
+msgstr ""
+
+msgid "ควรมีหัวข้อหลัก H1 เพียง 1 อันต่อหน้า"
+msgstr ""
+
+msgid "เพิ่มหัวข้อ H1 ในเนื้อหาหรือตรวจสอบว่า Theme แสดงหัวข้อบทความอยู่แล้ว"
+msgstr ""
+
+msgid "รูปภาพไม่มี Alt Text"
+msgstr ""
+
+msgid "รูปภาพที่ไม่มีข้อความalternate ไม่สามารถอธิบายความหมายให้ Search Engine ได้"
+msgstr ""
+
+msgid "เพิ่มคำอธิบาย Alt Text ให้รูปภาพในหน้านี้"
+msgstr ""
+
+msgid "หน้านี้ถูกตั้งค่า noindex"
+msgstr ""
+
+msgid "Search Engine จะไม่ทำดัชนีหน้านี้"
+msgstr ""
+
+msgid "ตรวจสอบว่าต้องการให้หน้านี้ปรากฏในผลการค้นหาหรือไม่"
+msgstr ""
+
+msgid "พบ SEO Title ซ้ำกัน"
+msgstr ""
+
+msgid "หน้าต่อไปนี้ใช้ SEO Title เดียวกัน: %s"
+msgstr ""
+
+msgid "แก้ไข SEO Title ให้แตกต่างกันในแต่ละหน้า"
+msgstr ""
+
+msgid "พบ Meta Description ซ้ำกัน"
+msgstr ""
+
+msgid "หน้าต่อไปนี้ใช้ Meta Description เดียวกัน: %s"
+msgstr ""
+
+msgid "เขียนคำอธิบายให้แตกต่างกันในแต่ละหน้า"
+msgstr ""
+
+msgid "พบลิงก์ภายในเสีย"
+msgstr ""
+
+msgid "พบ %d ลิงก์ที่ชี้ไปยังหน้าที่ไม่มีอยู่ เช่น %s"
+msgstr ""
+
+msgid "แก้ไขหรือลบลิงก์ที่เสียออกจากเนื้อหา"
+msgstr ""
+
+msgid "หน้าบางหน้าไม่มีลิงก์ภายใน"
+msgstr ""
+
+msgid "พบ %d หน้าที่ไม่มีลิงก์ภายในในเนื้อหา"
+msgstr ""
+
+msgid "เพิ่มลิงก์ไปยังหน้าอื่น ๆ ที่เกี่ยวข้องเพื่อกระจาย Page Authority"
+msgstr ""
+
+msgid "พบ Orphan Pages"
+msgstr ""
+
+msgid "พบ %d หน้าที่ไม่มีลิงก์ Inside ชี้มาหา เช่น %s"
+msgstr ""
+
+msgid "เพิ่มลิงก์จากหน้าอื่น ๆ หรือเพิ่มใน Navigation/Menu เพื่อให้ Search Engine ค้นพบหน้าเหล่านี้"
+msgstr ""
+
+msgid "แนะนำการเชื่อมโยงภายใน"
+msgstr ""
+
+msgid "หน้า \"%1$s\" และ \"%2$s\" มีคำสำคัญร่วมกัน (%3$s) แต่ยังไม่มีการเชื่อมโยงกัน"
+msgstr ""
+
+msgid "พิจารณาเพิ่มลิงก์จากหน้าหนึ่งไปยังอีกหน้า"
+msgstr ""

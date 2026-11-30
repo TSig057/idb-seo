@@ -1,0 +1,102 @@
+/* IDB SEO — Admin Styles */
+
+/* กล่อง Meta Box ด้านข้าง */
+#idb_seo_meta_box {
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	padding: 12px;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+#idb_seo_meta_box p {
+	margin: 0 0 10px;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+#idb_seo_meta_box strong {
+	display: block;
+	font-size: 12px;
+	color: #555;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+#idb_seo_meta_box input[type="text"],
+#idb_seo_meta_box input[type="url"],
+#idb_seo_meta_box select,
+#idb_seo_meta_box textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 6px 8px;
+	font-size: 13px;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	background: #fff;
+}
+
+#idb_seo_meta_box textarea {
+	resize: vertical;
+	height: 70px;
+}
+
+#idb_seo_meta_box .description {
+	display: block;
+	margin-top: 4px;
+	font-size: 12px;
+	color: #777;
+	font-style: italic;
+}
+
+/* ตัวเลือกเปิด/ปิดในหน้าตั้งค่า */
+#idb-seo-settings .enable-toggle {
+	margin: 8px 0;
+	font-size: 14px;
+}
+
+#idb-seo-settings .enable-toggle input {
+	margin-right: 6px;
+}
+
+/* หน้า SEO Audit */
+#idb-seo-audit .idb-seo-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	margin-right: 6px;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #fff;
+}
+
+#idb-seo-audit .idb-seo-badge-critical { background: #c62828; }
+#idb-seo-audit .idb-seo-badge-warning  { background: #ed6c02; }
+#idb-seo-audit .idb-seo-badge-info     { background: #1565c0; }
+
+.idb-seo-audit-table {
+	margin-top: 12px;
+	table-layout: fixed;
+}
+
+.idb-seo-audit-table th,
+.idb-seo-audit-table td {
+	padding: 10px 12px;
+	vertical-align: top;
+	font-size: 13px;
+	word-break: break-word;
+}
+
+.idb-seo-audit-table th:first-child { width: 22%; }
+.idb-seo-audit-table th:nth-child(2) { width: 30%; }
+.idb-seo-audit-table th:nth-child(3) { width: 30%; }
+.idb-seo-audit-table th:last-child { width: 18%; }
+
+@media screen and (max-width: 782px) {
+	.idb-seo-audit-table th,
+	.idb-seo-audit-table td {
+		display: block;
+		width: 100% !important;
+		box-sizing: border-box;
+	}
+}

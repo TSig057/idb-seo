@@ -1,0 +1,32 @@
+# IDB SEO — Files to ignore
+
+# Git / VCS
+.git/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Debug / logs / temporary
+debug.log
+*.log
+*.tmp
+*.temp
+*~
+__SEPARATE_TEST.tmp
+
+# Test artifacts / secrets (never commit)
+test-*.php
+*test*.php
+tests/
+phpunit.xml*
+.phpunit.result.cache
+*.zip
+.env
+*.key
+*.pem
+credentials.json

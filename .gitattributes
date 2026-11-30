@@ -1,0 +1,14 @@
+# IDB SEO — Export attributes for release ZIP (git archive)
+
+# เอกสาร/ไฟล์พัฒนาไม่ต้องรวมใน ZIP ที่ติดตั้งผ่าน WordPress
+*.md export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
+
+# ให้ zlib บีบอัดไฟล์ข้อความใน ZIP
+*.php   text eol=lf
+*.css   text eol=lf
+*.js    text eol=lf
+*.txt   text eol=lf
+*.pot   text eol=lf
+LICENSE text eol=lf
